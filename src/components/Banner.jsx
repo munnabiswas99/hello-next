@@ -7,7 +7,7 @@ const Banner = () => {
     const handleClick = () => {
         const pass = prompt();
         if(pass == '1234'){
-            router.push('dashboard');
+            router.push('/dashboard');
         }
     }
     return (

@@ -7,6 +7,7 @@ const Navbar = () => {
       <Link href={"/"} className="text-4xl py-3">🏪My story</Link>
       <nav className="space-x-4">
         <Link href={'/about'}>About</Link>
+        <Link href={'/story'}>Story</Link>
         <Link href={'/tutorials'}>Tutorials</Link>
         <Link href={'/register'}>Register</Link>
         <Link href={'/login'}>Login</Link>
